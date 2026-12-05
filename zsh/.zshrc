@@ -9,8 +9,10 @@ autoload -U compinit; compinit
 _comp_options+=(globdots)
 
 eval "$(starship init zsh)"
+eval "$(pyenv init -)"
 
 export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.browser-use/bin:$PATH"
 
 # Quick edit configuration files
 alias editstarship="vim ~/.config/starship.toml"
