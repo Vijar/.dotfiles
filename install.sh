@@ -9,11 +9,14 @@ if ! command -v brew &>/dev/null; then
   eval "$(/opt/homebrew/bin/brew shellenv)"
 fi
 
-brew install stow starship zoxide eza fnm \
+brew install stow starship zoxide eza fnm pyenv \
   zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search
 
 echo "==> Installing fonts..."
 brew install --cask font-commit-mono-nerd-font
+
+echo "==> Installing Ghostty..."
+brew install --cask ghostty
 
 echo "==> Stowing dotfiles..."
 cd "$DOTFILES"
