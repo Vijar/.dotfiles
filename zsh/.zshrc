@@ -8,6 +8,8 @@ setopt autocd
 autoload -U compinit; compinit
 _comp_options+=(globdots)
 
+# The Claude app's terminal panel has no Nerd Font: use the plain-glyph prompt there
+[[ "$TERM_PROGRAM" == "claude-desktop" ]] && export STARSHIP_CONFIG="$HOME/.config/starship-plain.toml"
 eval "$(starship init zsh)"
 eval "$(pyenv init -)"
 
@@ -40,3 +42,6 @@ bindkey "^[[A" history-substring-search-up
 bindkey "^[[B" history-substring-search-down
 eval "$(zoxide init zsh)"
 eval "$(fnm env --use-on-cd --shell zsh)"
+
+# Machine-specific overrides (not tracked)
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local

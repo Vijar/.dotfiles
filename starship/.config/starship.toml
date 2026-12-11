@@ -2,7 +2,6 @@
 command_timeout = 1500
 #  
 format = """
-[┏](#a3aed2)\
 [  ](bg:#a3aed2 fg:#090c0c)\
 [](bg:#769ff0 fg:#a3aed2)\
 $directory\
@@ -33,8 +32,8 @@ truncation_symbol = "…/"
 "Pictures" = " "
 
 [character]
-success_symbol = "[┗󰁕](bold #a3aed2)"
-error_symbol = "[┗](bold #a3aed2)[󰁕](bold red)"
+success_symbol = "[](bold #a3aed2)"
+error_symbol = "[](bold red)"
 
 [git_branch]
 symbol = ""
